@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JM 1773 Enterprise</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader-wrapper">
+  <div class="loader-content">
+    <img src="assets/logo.jpg" alt="JM Logo">
+    <h2>JM 1773 ENTERPRISE</h2>
+    <div class="loader"></div>
+  </div>
+</div>
+
+<!-- NAVBAR - FIXED: 1 Gallery, 1 Moon -->
+<header>
+<nav class="navbar">
+  <div class="logo"><img src="assets/logo.jpg" alt="JM Logo"></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#">Home</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#quote">Quote</a></li>
+  </ul>
+  <a href="https://wa.me/27795343876" class="quote-btn">Get Quote</a>
+  <div class="theme-toggle" id="themeToggle"><i class="fa-solid fa-moon"></i></div>
+  <div class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></div>
+</nav>
+</header>
+
+<!-- HERO SECTION - FIXED: <<section -->
+<section class="hero">
+  <video autoplay muted loop playsinline poster="assets/ceiling1.jpg" class="hero-video">
+    <source src="assets/interior.mp4" type="video/mp4">
+  </video>
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <span class="hero-badge">✦ Trusted in Mpumalanga • Since 2021</span>
+    <h1>JM 1773 <span id="changingText">Modern PVC Ceilings</span></h1>
+    <p>Professional PVC Ceilings, Cornices, Wardrobes, Chest Drawers and Custom Board Cutting Designs. Quality work, on time, at an affordable price.</p>
+    <div class="hero-buttons">
+      <a href="#" class="btn-primary">View Products</a>
+      <a href="https://wa.me/27795343876" class="btn-secondary">WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS SECTION -->
+<section class="stats-section reveal">
+  <div class="stats-container">
+    <div class="stat-box"><i class="fa-solid fa-house"></i><h2 class="counter" data-target="250">0</h2><p>Projects Completed</p></div>
+    <div class="stat-box"><i class="fa-solid fa-users"></i><h2 class="counter" data-target="180">0</h2><p>Happy Clients</p></div>
+    <div class="stat-box"><i class="fa-solid fa-layer-group"></i><h2 class="counter" data-target="320">0</h2><p>Ceilings Installed</p></div>
+    <div class="stat-box"><i class="fa-solid fa-award"></i><h2 class="counter" data-target="5">0</h2><p>Years Experience</p></div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section class="testimonials-section reveal">
+
+  <h2>What Our Clients Say</h2>
+  <p class="testimonial-subtitle">Trusted by homeowners and businesses for quality ceilings and furniture.</p>
+  <div class="testimonial-slider">
+    <div class="testimonial-card active-testimonial"><div class="client-initials">JM</div><h3>James Mokoena</h3><span>Home Owner</span><p>JM 1773 Enterprise installed beautiful PVC ceilings in my house. Professional work and excellent finishing.</p></div>
+    <div class="testimonial-card"><div class="client-initials">SN</div><h3>Sarah Nkosi</h3><span>Business Client</span><p>The wardrobe design exceeded my expectations. Modern, stylish and affordable.</p></div>
+    <div class="testimonial-card"><div class="client-initials">TD</div><h3>Thabo Dlamini</h3><span>Property Owner</span><p>Their ceiling and cornice installations transformed my entire home beautifully.</p></div>
+  </div>
+</section>
+
+<!-- SERVICES SECTION - FIXED: ONLY ONE LEFT -->
+<section class="services-section reveal">
+  <h2>Our Services</h2>
+  <div class="service-container">
+    <div class="card"><i class="fa-solid fa-border-all"></i><h3>PVC Ceilings</h3><p>Stylish modern ceiling installations for homes and offices.</p></div>
+    <div class="card"><i class="fa-solid fa-gear"></i><h3>Board Cutting</h3><p>Professional custom board cutting solutions for all designs.</p></div>
+    <div class="card"><i class="fa-solid fa-couch"></i><h3>Furniture</h3><p>Wardrobes, chest drawers, pedestals and TV stands.</p></div>
+  </div>
+</section>
+
+<!-- PRODUCTS SECTION -->
+<section class="products reveal">
+  <h2>Featured Products</h2>
+  <div class="search-box"><input type="text" id="searchInput" placeholder="Search products..."><i class="fa-solid fa-magnifying-glass"></i></div>
+  <div class="slider-wrapper">
+    <button class="slide-btn left-btn" id="leftBtn"><i class="fa-solid fa-chevron-left"></i></button>
+    <div class="product-slider" id="productSlider">
+      <div class="product-card"><img src="assets/ceiling1.jpg" alt="PVC Ceiling"><div class="product-content"><h3>PVC Ceilings</h3><p>Modern stylish PVC ceiling installations for luxury homes and offices.</p><a href="https://wa.me/27795343876" class="product-btn">Inquire Now</a></div></div>
+      <div class="product-card"><img src="assets/wardrobe1.jpg" alt="Wardrobe"><div class="product-content"><h3>Modern Wardrobes</h3><p>Elegant custom wardrobes with premium finishes and modern storage.</p><a href="https://wa.me/27795343876" class="product-btn">Inquire Now</a></div></div>
+      <div class="product-card"><img src="assets/drawer1.jpg" alt="Chest Drawer"><div class="product-content"><h3>Chest Drawers</h3><p>Beautiful chest drawers designed for modern bedrooms.</p><a href="https://wa.me/27795343876" class="product-btn">Inquire Now</a></div></div>
+      <div class="product-card"><img src="assets/cornice1.jpg" alt="Cornices"><div class="product-content"><h3>Cornices</h3><p>Decorative cornices that enhance interior ceiling aesthetics beautifully.</p><a href="https://wa.me/27795343876" class="product-btn">Inquire Now</a></div></div>
+      <div class="product-card"><img src="assets/pedestal1.jpg" alt="Pedestal"><div class="product-content"><h3>Pedestals</h3><p>Stylish modern bedside pedestals with premium finishing.</p><a href="https://wa.me/27795343876" class="product-btn">Inquire Now</a></div></div>
+      <div class="product-card"><img src="assets/tvstand1.jpg" alt="TV Stand"><div class="product-content"><h3>TV Stands</h3><p>Modern TV stand designs suitable for luxury living rooms.</p><a href="https://wa.me/27795343876" class="product-btn">Inquire Now</a></div></div>
+    </div>
+    <button class="slide-btn right-btn" id="rightBtn"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about">
+  <div class="about-text">
+    <h2>Why Choose JM 1773 Enterprise?</h2>
+    <p>We provide high-quality interior solutions with modern designs and professional finishing. We specialize in custom-made furniture, ceilings and decorative board cutting.</p>
+    <a href="#" class="btn-primary">Learn More</a>
+  </div>
+</section>
+
+<!-- QUOTE SECTION - FIXED: Added name= so email is not empty -->
+<section class="quote-section" id="quote">
+  <div class="quote-container">
+    <div class="quote-text">
+      <h2>Request a Free Quote</h2>
+      <p>Need PVC ceilings, wardrobes, cornices or custom furniture? Send us your details and we will contact you quickly.</p>
+      <img src="assets/logo.jpg" alt="Logo">
+    </div>
+<form class="quote-form" id="quoteForm">
+  <input type="text" name="Name" placeholder="Your Full Name" required>
+  <input type="tel" name="Phone" placeholder="Phone Number" required>
+  <select name="Product" required>
+    <option value="">Select Product</option>
+    <option>PVC Ceiling</option>
+    <option>Wardrobe</option>
+    <option>Cornices</option>
+    <option>Chest Drawer</option>
+    <option>Pedestal</option>
+    <option>TV Stand</option>
+  </select>
+  <textarea name="Details" placeholder="Project Details" rows="5"></textarea>
+  <button type="submit">Request Quote on WhatsApp</button>
+</form>  </div>
+</section>
+
+<!-- PAYMENT METHODS - MODERN -->
+<section class="payment-section reveal">
+  <h3>We Accept</h3>
+  <p>Safe & Secure Payments</p>
+<div class="payment-icons">
+  <div class="pay-box pay-visa"><i class="fa-brands fa-cc-visa"></i><span>Visa</span></div>
+  <div class="pay-box pay-master"><i class="fa-brands fa-cc-mastercard"></i><span>Mastercard</span></div>
+  <div class="pay-box pay-eft"><i class="fa-solid fa-building-columns"></i><span>EFT / Bank Transfer</span></div>
+  <div class="pay-box pay-snap"><i class="fa-solid fa-mobile-screen-button"></i><span>SnapScan</span></div>
+</div>
+  <p class="pay-note">50% deposit to confirm your order • Balance on completion</p>
+</section>
+<!-- HOW IT WORKS -->
+<section class="how-section reveal">
+  <h2>How It Works</h2>
+  <p class="section-sub">Easy in 3 steps</p>
+  <div class="how-container">
+    <div class="how-box"><span class="how-num">1</span><i class="fa-solid fa-file-pen"></i><h3>Request Quote</h3><p>Fill the form or WhatsApp us your sizes.</p></div>
+    <div class="how-box"><span class="how-num">2</span><i class="fa-solid fa-hand-holding-dollar"></i><h3>Pay 50% Deposit</h3><p>We confirm your order with EFT, SnapScan or Card.</p></div>
+    <div class="how-box"><span class="how-num">3</span><i class="fa-solid fa-screwdriver-wrench"></i><h3>We Install</h3><p>We install on time, you pay balance on completion.</p></div>
+  </div>
+</section>
+<!-- FOOTER -->
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-box"><img src="assets/logo.jpg" alt="Logo"><h3>JM 1773 ENTERPRISE</h3><p>Specialists in PVC ceilings, cornices, wardrobes, chest drawers and custom furniture designs.</p></div>
+    <div class="footer-box"><h3>Quick Links</h3><ul><li><a href="#">Home</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="#quote">Quote</a></li></ul></div>
+    <div class="footer-box"><h3>Services</h3><ul><li>PVC Ceilings</li><li>Wardrobes</li><li>Cornices</li><li>Chest Drawers</li><li>TV Stands</li></ul></div>
+    <div class="footer-box"><h3>Contact</h3><p><i class="fa-solid fa-phone"></i> 079 534 3876</p><p><i class="fa-solid fa-envelope"></i> info@jm1773.co.za</p><p><i class="fa-solid fa-location-dot"></i> Mpumalanga, South Africa</p>
+      <div class="footer-socials"><a href="https://facebook.com/JM1773Enterprise" target="_blank"><i class="fa-brands fa-facebook-f"></i></a><a href="#"><i class="fa-brands fa-instagram"></i></a><a href="#"><i class="fa-brands fa-whatsapp"></i></a></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>© 2026 JM 1773 Enterprise. All Rights Reserved.</p></div>
+</footer>
+
+<script src="script.js"></script>
+
+<!-- WHATSAPP FLOATING BUTTON - FIXED: ONLY ONE -->
+<a href="https://wa.me/27795343876?text=Hello%20I%20would%20like%20a%20quote" class="whatsapp-float" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+
+<script>
+document.getElementById('quoteForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const name = document.querySelector('[name="Name"]').value;
+  const phone = document.querySelector('[name="Phone"]').value;
+  const product = document.querySelector('[name="Product"]').value;
+  const details = document.querySelector('[name="Details"]').value;
+  const text = `NEW QUOTE REQUEST - JM 1773%0A%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Product:* ${product}%0A*Details:* ${details}`;
+  window.open(`https://wa.me/27766662230?text=${text}`, '_blank');
+});
+</script>
+</body>
+</html>
