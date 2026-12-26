@@ -1912,3 +1912,17 @@ body.light-mode .service-card p{
   opacity:0.8;
   margin:0 0 12px;
 }
+.product-card .price,
+.product-card .size {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  color: #222 !important;
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 6px 0;
+}
+.product-card {
+  height: auto !important;
+  overflow: visible !important;
+}
