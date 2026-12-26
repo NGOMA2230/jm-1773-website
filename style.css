@@ -1902,3 +1902,13 @@ body.light-mode .service-card p{
   position:relative;
   z-index:2;
 }
+.price{
+  font-size:22px;
+  font-weight:800;
+  color:#c9a227;
+  margin:8px 0 2px;
+}
+.size{
+  opacity:0.8;
+  margin:0 0 12px;
+}
