@@ -311,3 +311,17 @@ searchInput.addEventListener(
 
     }
 );
+// Force hero video autoplay
+const heroVideo = document.getElementById('heroVideo');
+if (heroVideo) {
+  heroVideo.muted = true;
+  heroVideo.playsInline = true;
+  const playPromise = heroVideo.play();
+  if (playPromise !== undefined) {
+    playPromise.catch(() => {
+      // If phone still blocks, play on first touch
+      document.addEventListener('touchstart', () => heroVideo.play(), { once: true });
+      document.addEventListener('click', () => heroVideo.play(), { once: true });
+    });
+  }
+}
